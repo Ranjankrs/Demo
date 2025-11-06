@@ -1,2 +1,4 @@
-t3.txt
-*.txt
+
+.env
+*.log
+demo/
